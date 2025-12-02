@@ -1,0 +1,17 @@
+{
+  "name": "smart-wallet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist",
+    "deploy:ci": "npm run build && gh-pages -d dist -r https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  }
+}
